@@ -1,6 +1,7 @@
 {
   "folders": [
-    {"path": "01_blink"}
+    {"path": "01_blink"},
+    {"path": "02_u8g2"}
   ]
 }
 

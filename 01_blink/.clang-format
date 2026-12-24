@@ -1,0 +1,2 @@
+BasedOnStyle: LLVM
+AlignConsecutiveAssignments: Consecutive # 等号对齐
