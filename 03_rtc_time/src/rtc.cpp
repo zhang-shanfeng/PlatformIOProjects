@@ -49,22 +49,22 @@ bool rtc_init()
   return waitForNtpSync(2000);
 }
 
-void rtc_task(void *pvParameters)
-{
+// void rtc_task(void *pvParameters)
+// {
 
-  while (1)
-  {
-    struct tm timeinfo;
-    if (!getLocalTime(&timeinfo))
-    {
-      Serial.println("时间不可用");
-      delay(1000);
-      return;
-    }
+//   while (1)
+//   {
+//     struct tm timeinfo;
+//     if (!getLocalTime(&timeinfo))
+//     {
+//       Serial.println("时间不可用");
+//       delay(1000);
+//       return;
+//     }
 
-    char buf[64];
-    strftime(buf, sizeof(buf), "%Y-%m-%d %H:%M:%S", &timeinfo);
-    Serial.println(buf);
-    vTaskDelay(pdMS_TO_TICKS(100));
-  }
-}
+//     char buf[64];
+//     strftime(buf, sizeof(buf), "%Y-%m-%d %H:%M:%S", &timeinfo);
+//     Serial.println(buf);
+//     vTaskDelay(pdMS_TO_TICKS(100));
+//   }
+// }

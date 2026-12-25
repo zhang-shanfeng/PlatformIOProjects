@@ -37,8 +37,9 @@ static void header_area(const char *title)
     return;
   }
 
-  int hour   = timeinfo.tm_hour;
-  int second = timeinfo.tm_sec;
+  int hour = timeinfo.tm_hour;
+  // int second = timeinfo.tm_sec;
+  int min = timeinfo.tm_min;
 
   u8g2.setFont(u8g2_font_9x15B_tr); // 一个较清晰的英文字体
   u8g2.setFontPosTop();             // 将坐标基准设为“文字顶部”
@@ -46,8 +47,8 @@ static void header_area(const char *title)
 
   u8g2.setFont(u8g2_font_timR12_tr);
   u8g2.setFontPosTop(); // 将坐标基准设为“文字顶部”
-  char buf[7];
-  snprintf(buf, sizeof(buf), "%02d:%02d", hour, second);
+  char buf[9];
+  snprintf(buf, sizeof(buf), "%02d:%02d", hour, min);
   u8g2.drawStr(SCREEN_W - strlen(buf) * 9 - 1, 0, buf);
 }
 

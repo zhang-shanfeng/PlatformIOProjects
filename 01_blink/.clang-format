@@ -1,2 +1,4 @@
 BasedOnStyle: LLVM
 AlignConsecutiveAssignments: Consecutive # 等号对齐
+BreakBeforeBraces: Allman # 所有大括号'{', '}'（包括控制语句、类、枚举等）都单独一行
+ColumnLimit: 120

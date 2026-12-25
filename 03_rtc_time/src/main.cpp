@@ -72,7 +72,7 @@ void setup()
   xTaskCreatePinnedToCore(led_task, "led_task", 4096, NULL, 1, NULL, 1);
   // 创建 u8g2 任务
   xTaskCreatePinnedToCore(oled_task, "oled_task", 4096, NULL, 1, NULL, 1);
-  xTaskCreatePinnedToCore(rtc_task, "rtc_task", 4096, NULL, 1, NULL, 1);
+  // xTaskCreatePinnedToCore(rtc_task, "rtc_task", 4096, NULL, 1, NULL, 1);
 
   print_esp32_info(); // 打印 ESP32 的芯片信息
 }
