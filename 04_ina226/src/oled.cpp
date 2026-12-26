@@ -53,9 +53,9 @@ static void header_area(const char *title)
 
 static void body_area()
 {
-  float v = ina226_i.getBusVoltage(); // 36.28V
-  float c = ina226_i.getCurrent();    // 5.235A
-  float p = v * c;                    // 120.85W
+  float v = fmaxf(ina226_i.getBusVoltage(), 0.0f); // 36.28V
+  float c = fmaxf(ina226_i.getCurrent(), 0.0f);    // 5.235A
+  float p = v * c;                                 // 120.85W
 
   char float_buf[10];
   snprintf(float_buf, sizeof(float_buf), "%.2fV", v);
