@@ -8,3 +8,5 @@ const uint8_t OLED_SCL     = 18;
 const uint8_t OLED_SDA     = 8;
 const uint8_t INA226_SCL   = 17;
 const uint8_t INA226_SDA   = 16;
+const uint8_t ADS1115_SCL  = 18;
+const uint8_t ADS1115_SDA  = 8;
